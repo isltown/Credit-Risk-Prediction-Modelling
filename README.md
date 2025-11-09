@@ -26,3 +26,8 @@ e) Model Evaluation - Performance measured using ROC-AUC Score and other metrics
 ## 4) Results
 
 Models were compared on performance metrics to determine the most effective approach for default prediction. CatBoost and Random Forest generally performed best due to their ability to handle non-linear patterns and categorical data effectively.
+
+* 1. We started with **RandomForrestClassifier**, for which we obtained an AUC scode of **0.66**. 
+   For the **RandomForrestClassifier** we also experimented with **OneHotEncoder**, replacing the categorical features with dummified values (introducing one dummy variable for each category). The AUC score did not improved significantly in this case.
+* 2. Next we used  an **AdaBoostClassifier** model, with lower AUC score (**0.65**).   
+* 3. Finally, we followed with an **CatBoostClassifier** model, with lower AUC score (**0.66**).  
